@@ -1,5 +1,20 @@
 {
-  "desktop": {},
+  "desktop": {
+    "version": "1.0.16",
+    "notes": "- Update popup: the app checks for new versions and installs them itself",
+    "mac": {
+      "name": "MzDownloader-1.0.16-mac-arm64.dmg",
+      "size": 113754057,
+      "sha256": "5f46dc1111682b8b758844b291d1f648c2a608429a7a93fb86b7aedfe6af7a43",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.16/MzDownloader-1.0.16-mac-arm64.dmg"
+    },
+    "windows": {
+      "name": "MzDownloader-Setup-1.0.16.exe",
+      "size": 141499239,
+      "sha256": "c71e9825578733cff8ee95def82c43166f9fef728711cddda18bafd1d0681b9b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.16/MzDownloader-Setup-1.0.16.exe"
+    }
+  },
   "android": {
     "version": "1.0.5",
     "notes": "- Release tools: test builds, publish to the public releases repo\n- Update popup: the app checks for new versions and offers to install them\n- Keyboard only opens when you tap the link box; account buttons fit on one line\n- Sharper YouTube / Facebook icons\n- Facebook: the login page shows again; public videos load without login first",
