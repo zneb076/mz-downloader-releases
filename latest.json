@@ -1,4 +1,13 @@
 {
   "desktop": {},
-  "android": {}
+  "android": {
+    "version": "1.0.5",
+    "notes": "- Release tools: test builds, publish to the public releases repo\n- Update popup: the app checks for new versions and offers to install them\n- Keyboard only opens when you tap the link box; account buttons fit on one line\n- Sharper YouTube / Facebook icons\n- Facebook: the login page shows again; public videos load without login first",
+    "apk": {
+      "name": "MzDownloader-1.0.5-android.apk",
+      "size": 106855095,
+      "sha256": "fbbf07cde88302122167433777032dfaa5e8931c7c5f2df3165848d2745a787b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.5/MzDownloader-1.0.5-android.apk"
+    }
+  }
 }
