@@ -1,7 +1,7 @@
 {
   "desktop": {
     "version": "1.0.16",
-    "notes": "- Update popup: the app checks for new versions and installs them itself",
+    "notes": "- เด้งแจ้งเวอร์ชันใหม่ แล้วกดอัปเดตได้ในโปรแกรมเลย\n- Facebook: โหลดโพสต์สาธารณะแบบไม่ล็อกอินก่อน (แก้ reel ที่ขึ้นว่าต้องล็อกอิน)\n- ตั้งค่า › บัญชี: เช็กการล็อกอินได้ทั้ง YouTube และ Facebook\n- ปุ่มเปิดโฟลเดอร์ในทุกแถวของคิว\n- ป้าย “ติดตามอยู่” ย้ายไปต่อท้ายชื่อ playlist, เอา tooltip ที่ซ้ำออก\n- หน้าต่างเริ่มต้นกว้างขึ้น ข้อความในหน้าตั้งค่าไม่โดนตัด",
     "mac": {
       "name": "MzDownloader-1.0.16-mac-arm64.dmg",
       "size": 113754057,
@@ -17,7 +17,7 @@
   },
   "android": {
     "version": "1.0.5",
-    "notes": "- Release tools: test builds, publish to the public releases repo\n- Update popup: the app checks for new versions and offers to install them\n- Keyboard only opens when you tap the link box; account buttons fit on one line\n- Sharper YouTube / Facebook icons\n- Facebook: the login page shows again; public videos load without login first",
+    "notes": "- เด้งแจ้งเวอร์ชันใหม่ แล้วกดอัปเดตได้ในแอปเลย\n- ล็อกอิน Facebook ในแอปได้แล้ว (เดิมขึ้นหน้าขาว)\n- Facebook: โหลดโพสต์สาธารณะแบบไม่ล็อกอินก่อน\n- ไอคอน YouTube / Facebook คมชัดขึ้น\n- คีย์บอร์ดไม่เด้งเอง ขึ้นเฉพาะตอนแตะช่องลิงก์\n- ปุ่มออกจากระบบ / ล็อกอินใหม่อยู่บรรทัดเดียวกัน",
     "apk": {
       "name": "MzDownloader-1.0.5-android.apk",
       "size": 106855095,
