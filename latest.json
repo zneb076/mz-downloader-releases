@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.5",
-    "notes": "- เด้งแจ้งเวอร์ชันใหม่ แล้วกดอัปเดตได้ในแอปเลย\n- ล็อกอิน Facebook ในแอปได้แล้ว (เดิมขึ้นหน้าขาว)\n- Facebook: โหลดโพสต์สาธารณะแบบไม่ล็อกอินก่อน\n- ไอคอน YouTube / Facebook คมชัดขึ้น\n- คีย์บอร์ดไม่เด้งเอง ขึ้นเฉพาะตอนแตะช่องลิงก์\n- ปุ่มออกจากระบบ / ล็อกอินใหม่อยู่บรรทัดเดียวกัน",
+    "version": "1.0.6",
+    "notes": "- ตรวจลิงก์เร็วขึ้น (ลิงก์คลิปที่อยู่ใน playlist)\n- ธีมเลือกได้ 3 แบบในตั้งค่า: มืด / สว่าง / อัตโนมัติ (ตามโหมดมืดของมือถือ)\n- วางลิงก์ด้วยไอคอนแล้วตรวจให้ทันที ไม่ต้องกดปุ่มตรวจสอบ\n- ปุ่มออกจากระบบเป็นไอคอน\n- ไอคอนค้นหาย้ายมาอยู่ท้ายแถวตัวกรอง กดแล้วพิมพ์ได้เลย",
     "apk": {
-      "name": "MzDownloader-1.0.5-android.apk",
-      "size": 106855095,
-      "sha256": "fbbf07cde88302122167433777032dfaa5e8931c7c5f2df3165848d2745a787b",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.5/MzDownloader-1.0.5-android.apk"
+      "name": "MzDownloader-1.0.6-android.apk",
+      "size": 106866091,
+      "sha256": "c6cee03e52e6bd11678046a264af06fee2762e4b4e3752cb73c61ff1ce936cb4",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.6/MzDownloader-1.0.6-android.apk"
     }
   }
 }
