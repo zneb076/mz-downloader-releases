@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.16",
-    "notes": "- เด้งแจ้งเวอร์ชันใหม่ แล้วกดอัปเดตได้ในโปรแกรมเลย\n- Facebook: โหลดโพสต์สาธารณะแบบไม่ล็อกอินก่อน (แก้ reel ที่ขึ้นว่าต้องล็อกอิน)\n- ตั้งค่า › บัญชี: เช็กการล็อกอินได้ทั้ง YouTube และ Facebook\n- ปุ่มเปิดโฟลเดอร์ในทุกแถวของคิว\n- ป้าย “ติดตามอยู่” ย้ายไปต่อท้ายชื่อ playlist, เอา tooltip ที่ซ้ำออก\n- หน้าต่างเริ่มต้นกว้างขึ้น ข้อความในหน้าตั้งค่าไม่โดนตัด",
+    "version": "1.0.17",
+    "notes": "- ตรวจลิงก์เร็วขึ้น (ลิงก์คลิปที่อยู่ใน playlist เร็วขึ้นราว 2 วินาที)\n- หน้าต่างดาวน์โหลดใหม่: playlist แสดงรายการคลิปฝั่งซ้าย ตั้งค่าฝั่งขวา เห็นครบไม่ต้องเลื่อน แม้บนจอ MacBook\n- โปรแกรมจำขนาดและตำแหน่งหน้าต่างไว้ เปิดครั้งหน้าเป็นแบบเดิม\n- ธีมเลือกได้ 3 แบบในตั้งค่า: มืด / สว่าง / อัตโนมัติ (ตามเครื่อง) และแถบชื่อหน้าต่างเปลี่ยนตามธีม",
     "mac": {
-      "name": "MzDownloader-1.0.16-mac-arm64.dmg",
-      "size": 113754057,
-      "sha256": "5f46dc1111682b8b758844b291d1f648c2a608429a7a93fb86b7aedfe6af7a43",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.16/MzDownloader-1.0.16-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.17-mac-arm64.dmg",
+      "size": 113361898,
+      "sha256": "538523915c7f65701778e93b9a7103781c3b744e706f29cf7073ce6e7f773cae",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.17/MzDownloader-1.0.17-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.16.exe",
-      "size": 141499239,
-      "sha256": "c71e9825578733cff8ee95def82c43166f9fef728711cddda18bafd1d0681b9b",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.16/MzDownloader-Setup-1.0.16.exe"
+      "name": "MzDownloader-Setup-1.0.17.exe",
+      "size": 141498293,
+      "sha256": "2fb2f01d78ad7c3de5b3faac3bc6656faeee231e3195db1f5cb873f336c3325f",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.17/MzDownloader-Setup-1.0.17.exe"
     }
   },
   "android": {
