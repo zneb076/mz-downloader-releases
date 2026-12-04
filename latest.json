@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.8",
-    "notes": "- หน้าดาวน์โหลดบอก “จะเก็บที่ …” เป็นตัวสีเขียว เห็นชัดว่าไฟล์จะไปอยู่ไหน\n- เอาเมนู “ล้างที่เสร็จแล้ว” ออก — ถ้าจะเอาออก ให้กดค้างที่รายการ แล้วเลือกว่าจะเก็บไฟล์หรือลบไฟล์ด้วย",
+    "version": "1.0.9",
+    "notes": "- แก้โหลดวิดีโอ Facebook ไม่ได้เมื่อชื่อโพสต์ภาษาไทยยาวมาก — ชื่อไฟล์จะถูกย่อให้พอดีอัตโนมัติ",
     "apk": {
-      "name": "MzDownloader-1.0.8-android.apk",
-      "size": 106866431,
-      "sha256": "a869ea4cc05cf3cc703af0cecbad75cb802362b994a6ae4ae9c593aead32451e",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.8/MzDownloader-1.0.8-android.apk"
+      "name": "MzDownloader-1.0.9-android.apk",
+      "size": 106866183,
+      "sha256": "b5e1c670198e824aa8928873468d489b4e71f4cee475133bcaf6cb732f5aed3b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.9/MzDownloader-1.0.9-android.apk"
     }
   }
 }
