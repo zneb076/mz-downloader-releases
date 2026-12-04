@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.18",
-    "notes": "- หน้าต่างแจ้งเตือนใช้ป้ายสีตามธีม (เตือน / ข้อมูล / สำเร็จ) แทนรูป ? สีดำ มองเห็นชัดในธีมมืด\n- เพิ่มไอคอน i ข้างช่องโฟลเดอร์ อธิบายว่าไฟล์จะเก็บที่ไหน: คลิปเดียวลงโฟลเดอร์ที่เลือกตรง ๆ, playlist สร้างโฟลเดอร์ย่อยชื่อ playlist, Facebook แยกตามชื่อเพจ\n- ปุ่มในหน้าต่างยืนยันตั้งชื่อชัดขึ้น (เช่น “สร้างไฟล์”, “กู้คืน”)",
+    "version": "1.0.19",
+    "notes": "- ย้ายโฟลเดอร์ของ playlist ได้: คลิกขวาที่ playlist › “ย้ายไปโฟลเดอร์อื่น…” ไฟล์ที่โหลดแล้ว (รวมซับและไฟล์ chapter) ย้ายไปด้วย และ playlist ที่ติดตามจะโหลดคลิปใหม่ลงที่ใหม่\n- ตั้งค่าการติดตาม: เลือกโฟลเดอร์ใหม่แล้วบอกทันทีว่าจะย้ายไปที่ไหน กดบันทึกแล้วเลือกได้ว่าจะย้ายคลิปเดิมไปด้วยไหม\n- หน้าต่างดาวน์โหลดบอก “จะเก็บที่ …” ใต้ช่องโฟลเดอร์ (playlist แสดงโฟลเดอร์ย่อยชื่อ playlist ให้เห็นเลย)\n- ตั้งค่า: มีตัวอย่างว่าคลิปเดียว / playlist / Facebook จะเก็บที่ไหน\n- ลิงก์ที่อยู่ใน playlist ส่วนตัวที่เปิดไม่ได้ จะบอกเหตุผลแทนการเงียบไป",
     "mac": {
-      "name": "MzDownloader-1.0.18-mac-arm64.dmg",
-      "size": 113584777,
-      "sha256": "11922305a99f10ca2cf795ae39bbebaee695f0a07aaf3199d170a50f8b8a7a7f",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.18/MzDownloader-1.0.18-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.19-mac-arm64.dmg",
+      "size": 113376550,
+      "sha256": "58ec963065e9d07b131026d42a56806429ffb619596df6ba280c01c5586109f1",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.19/MzDownloader-1.0.19-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.18.exe",
-      "size": 141515135,
-      "sha256": "5d8e785d116a959fad0d7b4cb8a1661d156d94f21e3ad127a72544785ed01966",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.18/MzDownloader-Setup-1.0.18.exe"
+      "name": "MzDownloader-Setup-1.0.19.exe",
+      "size": 141533679,
+      "sha256": "ffff2d3370ef273b40216e5119ec34123ae4a49a5ea4c1be887c64aef5850fd8",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.19/MzDownloader-Setup-1.0.19.exe"
     }
   },
   "android": {
