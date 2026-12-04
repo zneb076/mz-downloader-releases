@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.9",
-    "notes": "- แก้โหลดวิดีโอ Facebook ไม่ได้เมื่อชื่อโพสต์ภาษาไทยยาวมาก — ชื่อไฟล์จะถูกย่อให้พอดีอัตโนมัติ",
+    "version": "1.0.10",
+    "notes": "- คลิปหรือ playlist ที่ยังโหลดไม่เสร็จ มีป้ายบนรูปบอกสถานะ (รอโหลด / 42% / หยุดไว้ / 3/10)\n- ตั้งค่า › NAS: ใส่ที่อยู่ NAS แล้วมีลิงก์ Mz Downloader / Chromium / Jellyfin ให้กดได้เลย",
     "apk": {
-      "name": "MzDownloader-1.0.9-android.apk",
-      "size": 106866183,
-      "sha256": "b5e1c670198e824aa8928873468d489b4e71f4cee475133bcaf6cb732f5aed3b",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.9/MzDownloader-1.0.9-android.apk"
+      "name": "MzDownloader-1.0.10-android.apk",
+      "size": 106877243,
+      "sha256": "b2037abf94ac13b11a637be463a478839d1b3a724e6954f394cd41cb29cfe847",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.10/MzDownloader-1.0.10-android.apk"
     }
   }
 }
