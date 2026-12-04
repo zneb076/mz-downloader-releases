@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.7",
-    "notes": "- เพิ่มไอคอน i ข้าง “บันทึกที่” อธิบายว่าไฟล์จะเก็บที่ไหน: คลิปเดียวอยู่ที่ Download/Mz Downloader, playlist แยกโฟลเดอร์ย่อยตามชื่อ, Facebook อยู่ที่ Facebook/ชื่อเพจ",
+    "version": "1.0.8",
+    "notes": "- หน้าดาวน์โหลดบอก “จะเก็บที่ …” เป็นตัวสีเขียว เห็นชัดว่าไฟล์จะไปอยู่ไหน\n- เอาเมนู “ล้างที่เสร็จแล้ว” ออก — ถ้าจะเอาออก ให้กดค้างที่รายการ แล้วเลือกว่าจะเก็บไฟล์หรือลบไฟล์ด้วย",
     "apk": {
-      "name": "MzDownloader-1.0.7-android.apk",
-      "size": 106876043,
-      "sha256": "ac6d1e28b1f263b0f4bad3777825fd9dc42f918ba7b7a7e69445fddd475b01c4",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.7/MzDownloader-1.0.7-android.apk"
+      "name": "MzDownloader-1.0.8-android.apk",
+      "size": 106866431,
+      "sha256": "a869ea4cc05cf3cc703af0cecbad75cb802362b994a6ae4ae9c593aead32451e",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.8/MzDownloader-1.0.8-android.apk"
     }
   }
 }
