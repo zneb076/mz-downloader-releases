@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.21",
-    "notes": "- เร็วและลื่นขึ้น: ฐานข้อมูลคิวไม่ล็อกค้างระหว่างโหลดหรือกดติดตาม playlist\n- เช็ก playlist ที่ติดตาม: ถ้า YouTube สะดุดชั่วคราว จะลองใหม่เอง และบอกเป็นภาษาไทยถ้ายังไม่ได้\n- แก้ข้อความ “เช็กล่าสุด …” ที่ถูกตัดหลังกด Sync\n- เอาปุ่ม “ล้างที่เสร็จแล้ว” ออก — ถ้าจะเอาออก ให้กด ✕ ที่รายการ แล้วเลือกว่าจะเก็บไฟล์หรือลบไฟล์ด้วย",
+    "version": "1.0.22",
+    "notes": "- แก้โหลดวิดีโอ Facebook ไม่ได้ (“File name too long”) เมื่อชื่อโพสต์ภาษาไทยยาวมาก — ชื่อไฟล์จะถูกย่อให้พอดีอัตโนมัติ\n- ลบ playlist พร้อมไฟล์: ลบไฟล์ที่เหลือในโฟลเดอร์ของ playlist ให้ครบด้วย (รวมคลิปที่เคยเอาออกจากคิวไปแล้ว)",
     "mac": {
-      "name": "MzDownloader-1.0.21-mac-arm64.dmg",
-      "size": 113785059,
-      "sha256": "6821b614741d2059467cc3730b8b6459f0dfc277c289372fbfee885af8a045b3",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.21/MzDownloader-1.0.21-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.22-mac-arm64.dmg",
+      "size": 112617532,
+      "sha256": "d01378caa19d9ec00081c8a7f08fbb9784f0cc664b939e8584e0367beb1b71ef",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.22/MzDownloader-1.0.22-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.21.exe",
-      "size": 141527437,
-      "sha256": "3c5693811685998888e0d78edf6322c94063421bc3e7580f549d1621c5b03111",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.21/MzDownloader-Setup-1.0.21.exe"
+      "name": "MzDownloader-Setup-1.0.22.exe",
+      "size": 141528119,
+      "sha256": "6804ed2aa3c58fb570afb5cc9b4a27d578342ab96fcf4b8c8cf31551ab2519f6",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.22/MzDownloader-Setup-1.0.22.exe"
     }
   },
   "android": {
