@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.23",
-    "notes": "- คลิปหรือ playlist ที่ยังโหลดไม่เสร็จ มีป้ายบนรูปบอกสถานะ (รอโหลด / 42% / หยุดไว้ / 3/10)\n- ปุ่มเลือกรูปเล็ก / ใหญ่ในคิว (จำค่าล่าสุด)\n- ใส่รูปปกจาก YouTube / Facebook ในไฟล์วิดีโอ และเลือกเขียนไฟล์ข้อมูลสำหรับ Jellyfin ได้ (ตั้งค่า)\n- แก้การเรียงตามวันที่: คลิปที่ลงวันเดียวกันเรียงตามเวลา / เลข EP ถูกต้อง\n- ตั้งค่า › NAS: ใส่ที่อยู่ NAS แล้วมีลิงก์ Mz Downloader / Chromium / Jellyfin ให้กดได้เลย\n- ✕ ล้างช่องค้นหาเห็นชัดขึ้น",
+    "version": "1.0.24",
+    "notes": "โหมด NAS: ส่งลิงก์ไปโหลดบน NAS (เลือก “โหลดที่: เครื่องนี้ / NAS”), เมนู NAS ดูคิวและ playlist บน NAS, ตัวเล่นวิดีโอในแอป (ถัดไป/ก่อนหน้า ลากเพื่อเลื่อน กดค้าง 2×), ย้ายโฟลเดอร์บน NAS, เติมรูปปกให้คลิปเก่า, ช่องติ๊กในตั้งค่าเรียงสวยขึ้น",
     "mac": {
-      "name": "MzDownloader-1.0.23-mac-arm64.dmg",
-      "size": 113387492,
-      "sha256": "00f143ce5acc64f1ef06e0d5a041e1f72578e9648ce7074632f94e8107542fde",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.23/MzDownloader-1.0.23-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.24-mac-arm64.dmg",
+      "size": 130600473,
+      "sha256": "f8fc2314dd51a5f151ffd002e0aadf8abdd8b36cd0b96571a91cf09037653127",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.24/MzDownloader-1.0.24-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.23.exe",
-      "size": 141550379,
-      "sha256": "bae29573dd865a2a336d753c75f407613b548786c297311ee7c3356538b3be74",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.23/MzDownloader-Setup-1.0.23.exe"
+      "name": "MzDownloader-Setup-1.0.24.exe",
+      "size": 153046489,
+      "sha256": "da820810aecb0320f886695ba23740dd5b8cd4c16b583c4cffe5467eeee40907",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.24/MzDownloader-Setup-1.0.24.exe"
     }
   },
   "android": {
