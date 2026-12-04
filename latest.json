@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.19",
-    "notes": "- ย้ายโฟลเดอร์ของ playlist ได้: คลิกขวาที่ playlist › “ย้ายไปโฟลเดอร์อื่น…” ไฟล์ที่โหลดแล้ว (รวมซับและไฟล์ chapter) ย้ายไปด้วย และ playlist ที่ติดตามจะโหลดคลิปใหม่ลงที่ใหม่\n- ตั้งค่าการติดตาม: เลือกโฟลเดอร์ใหม่แล้วบอกทันทีว่าจะย้ายไปที่ไหน กดบันทึกแล้วเลือกได้ว่าจะย้ายคลิปเดิมไปด้วยไหม\n- หน้าต่างดาวน์โหลดบอก “จะเก็บที่ …” ใต้ช่องโฟลเดอร์ (playlist แสดงโฟลเดอร์ย่อยชื่อ playlist ให้เห็นเลย)\n- ตั้งค่า: มีตัวอย่างว่าคลิปเดียว / playlist / Facebook จะเก็บที่ไหน\n- ลิงก์ที่อยู่ใน playlist ส่วนตัวที่เปิดไม่ได้ จะบอกเหตุผลแทนการเงียบไป",
+    "version": "1.0.20",
+    "notes": "- ย้ายโฟลเดอร์ playlist: หน้าต่างใหม่ เลือกปลายทาง แล้วกดปุ่มชื่อ playlist เพื่อใส่ในโฟลเดอร์ชื่อ playlist ได้ในคลิกเดียว\n- ตั้งค่าการติดตาม: มีปุ่มชื่อ playlist แบบเดียวกัน และปุ่ม “ย้ายไปด้วย” เป็นตัวเลือกหลักสีเขียว\n- ปุ่ม ✕ ล้างช่องวางลิงก์เห็นชัดขึ้น",
     "mac": {
-      "name": "MzDownloader-1.0.19-mac-arm64.dmg",
-      "size": 113376550,
-      "sha256": "58ec963065e9d07b131026d42a56806429ffb619596df6ba280c01c5586109f1",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.19/MzDownloader-1.0.19-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.20-mac-arm64.dmg",
+      "size": 113380875,
+      "sha256": "2e674830d449d2d5e22ddbd428bbaf9ccaf5ccc945977239e6a0fd711e147b51",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.20/MzDownloader-1.0.20-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.19.exe",
-      "size": 141533679,
-      "sha256": "ffff2d3370ef273b40216e5119ec34123ae4a49a5ea4c1be887c64aef5850fd8",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.19/MzDownloader-Setup-1.0.19.exe"
+      "name": "MzDownloader-Setup-1.0.20.exe",
+      "size": 141544366,
+      "sha256": "d6ef306fe0ffe9f543a32ce03e9b7a697381d0b478225f44f591cc9139d4a46a",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.20/MzDownloader-Setup-1.0.20.exe"
     }
   },
   "android": {
