@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.10",
-    "notes": "- คลิปหรือ playlist ที่ยังโหลดไม่เสร็จ มีป้ายบนรูปบอกสถานะ (รอโหลด / 42% / หยุดไว้ / 3/10)\n- ตั้งค่า › NAS: ใส่ที่อยู่ NAS แล้วมีลิงก์ Mz Downloader / Chromium / Jellyfin ให้กดได้เลย",
+    "version": "1.0.11",
+    "notes": "โหมด NAS: ส่งลิงก์ไปโหลดบน NAS, แท็บ มือถือ | NAS ดูคิวและ playlist บน NAS, ตัวเล่นวิดีโอในแอป (ถัดไป/ก่อนหน้า ลากเพื่อเลื่อน กดค้าง 2×), แสดงรายการแบบกระชับ",
     "apk": {
-      "name": "MzDownloader-1.0.10-android.apk",
-      "size": 106877243,
-      "sha256": "b2037abf94ac13b11a637be463a478839d1b3a724e6954f394cd41cb29cfe847",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.10/MzDownloader-1.0.10-android.apk"
+      "name": "MzDownloader-1.0.11-android.apk",
+      "size": 112852060,
+      "sha256": "030f33568220fd022ccbd5d4f306c2ae7752753029ab93da7666345c3d882b01",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.11/MzDownloader-1.0.11-android.apk"
     }
   }
 }
