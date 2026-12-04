@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.20",
-    "notes": "- ย้ายโฟลเดอร์ playlist: หน้าต่างใหม่ เลือกปลายทาง แล้วกดปุ่มชื่อ playlist เพื่อใส่ในโฟลเดอร์ชื่อ playlist ได้ในคลิกเดียว\n- ตั้งค่าการติดตาม: มีปุ่มชื่อ playlist แบบเดียวกัน และปุ่ม “ย้ายไปด้วย” เป็นตัวเลือกหลักสีเขียว\n- ปุ่ม ✕ ล้างช่องวางลิงก์เห็นชัดขึ้น",
+    "version": "1.0.21",
+    "notes": "- เร็วและลื่นขึ้น: ฐานข้อมูลคิวไม่ล็อกค้างระหว่างโหลดหรือกดติดตาม playlist\n- เช็ก playlist ที่ติดตาม: ถ้า YouTube สะดุดชั่วคราว จะลองใหม่เอง และบอกเป็นภาษาไทยถ้ายังไม่ได้\n- แก้ข้อความ “เช็กล่าสุด …” ที่ถูกตัดหลังกด Sync\n- เอาปุ่ม “ล้างที่เสร็จแล้ว” ออก — ถ้าจะเอาออก ให้กด ✕ ที่รายการ แล้วเลือกว่าจะเก็บไฟล์หรือลบไฟล์ด้วย",
     "mac": {
-      "name": "MzDownloader-1.0.20-mac-arm64.dmg",
-      "size": 113380875,
-      "sha256": "2e674830d449d2d5e22ddbd428bbaf9ccaf5ccc945977239e6a0fd711e147b51",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.20/MzDownloader-1.0.20-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.21-mac-arm64.dmg",
+      "size": 113785059,
+      "sha256": "6821b614741d2059467cc3730b8b6459f0dfc277c289372fbfee885af8a045b3",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.21/MzDownloader-1.0.21-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.20.exe",
-      "size": 141544366,
-      "sha256": "d6ef306fe0ffe9f543a32ce03e9b7a697381d0b478225f44f591cc9139d4a46a",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.20/MzDownloader-Setup-1.0.20.exe"
+      "name": "MzDownloader-Setup-1.0.21.exe",
+      "size": 141527437,
+      "sha256": "3c5693811685998888e0d78edf6322c94063421bc3e7580f549d1621c5b03111",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.21/MzDownloader-Setup-1.0.21.exe"
     }
   },
   "android": {
