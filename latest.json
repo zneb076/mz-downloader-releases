@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.6",
-    "notes": "- ตรวจลิงก์เร็วขึ้น (ลิงก์คลิปที่อยู่ใน playlist)\n- ธีมเลือกได้ 3 แบบในตั้งค่า: มืด / สว่าง / อัตโนมัติ (ตามโหมดมืดของมือถือ)\n- วางลิงก์ด้วยไอคอนแล้วตรวจให้ทันที ไม่ต้องกดปุ่มตรวจสอบ\n- ปุ่มออกจากระบบเป็นไอคอน\n- ไอคอนค้นหาย้ายมาอยู่ท้ายแถวตัวกรอง กดแล้วพิมพ์ได้เลย",
+    "version": "1.0.7",
+    "notes": "- เพิ่มไอคอน i ข้าง “บันทึกที่” อธิบายว่าไฟล์จะเก็บที่ไหน: คลิปเดียวอยู่ที่ Download/Mz Downloader, playlist แยกโฟลเดอร์ย่อยตามชื่อ, Facebook อยู่ที่ Facebook/ชื่อเพจ",
     "apk": {
-      "name": "MzDownloader-1.0.6-android.apk",
-      "size": 106866091,
-      "sha256": "c6cee03e52e6bd11678046a264af06fee2762e4b4e3752cb73c61ff1ce936cb4",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.6/MzDownloader-1.0.6-android.apk"
+      "name": "MzDownloader-1.0.7-android.apk",
+      "size": 106876043,
+      "sha256": "ac6d1e28b1f263b0f4bad3777825fd9dc42f918ba7b7a7e69445fddd475b01c4",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.7/MzDownloader-1.0.7-android.apk"
     }
   }
 }
