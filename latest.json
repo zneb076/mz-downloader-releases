@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.11",
-    "notes": "โหมด NAS: ส่งลิงก์ไปโหลดบน NAS, แท็บ มือถือ | NAS ดูคิวและ playlist บน NAS, ตัวเล่นวิดีโอในแอป (ถัดไป/ก่อนหน้า ลากเพื่อเลื่อน กดค้าง 2×), แสดงรายการแบบกระชับ",
+    "version": "1.0.16",
+    "notes": "- แท็บ NAS: เข้าสู่ระบบด้วย Google สำหรับคนในบ้าน (แต่ละคนเห็นเฉพาะคิวและไฟล์ของตัวเอง)\n- แชร์คลิปหรือ playlist ให้ทุกคนหรือเลือกคน และแท็บ “แชร์กับฉัน”\n- อยู่บ้านใช้ที่อยู่ในบ้านของ NAS ให้เอง (เร็วกว่า) นอกบ้านใช้ที่อยู่สาธารณะ (🏠/🌐 เลือกเองได้)\n- แตะคลิปเพื่อเปิดเมนู ปุ่ม ▶ เล่นในแอป · คลิปแนวนอนเปิดแบบจอตั้งก่อน เอียงจอหรือกดปุ่มเต็มจอแล้วค่อยหมุน\n- เอาออกจากคิวแล้วไฟล์ยังอยู่ (ซ่อน) กด “เลิกทำ” ได้ · ลบไฟล์ต้องยืนยันอีกครั้ง",
     "apk": {
-      "name": "MzDownloader-1.0.11-android.apk",
-      "size": 112852060,
-      "sha256": "030f33568220fd022ccbd5d4f306c2ae7752753029ab93da7666345c3d882b01",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.11/MzDownloader-1.0.11-android.apk"
+      "name": "MzDownloader-1.0.16-android.apk",
+      "size": 112974100,
+      "sha256": "6cceb9a5918bc4dbdbe35edf1bfba13b1ba333c10c3cce39395b52b23f6023a6",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.16/MzDownloader-1.0.16-android.apk"
     }
   }
 }
