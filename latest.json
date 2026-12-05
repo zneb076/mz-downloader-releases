@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.28",
-    "notes": "• วางลิงก์ TikTok, Instagram, Pinterest, X ได้แล้ว (โหลดลงเครื่องหรือส่งไป NAS) — เก็บที่ ชื่อเว็บ/ชื่อบัญชี\n• คลิปแนวตั้ง (TikTok, Reels, Shorts) ได้ความชัด 1080p เต็ม\n• Windows: ล็อกอิน YouTube ผ่าน “หน้าต่าง Chrome ของแอป” ได้ (ตั้งค่า › บัญชี) ใช้แทน Chrome ปกติที่อ่านการล็อกอินไม่ได้\n• ไอคอนบอกเว็บที่มา ตัวกรอง “อื่น ๆ” และข้อความแจ้งเมื่อโหลดไม่ได้ที่ชัดขึ้น",
+    "version": "1.0.29",
+    "notes": "• ติดตามบัญชี TikTok ได้เหมือนช่อง YouTube — NAS โหลดคลิปใหม่ของบัญชีนั้นให้เอง\n• ตัวกรองมีโลโก้ และแยกปุ่มตามเว็บที่มีในรายการ (TikTok, Pinterest ฯลฯ)\n• ไอคอน playlist อยู่บนรูป · playlist ที่มีไฟล์ซ่อนมีเครื่องหมายตาปิด และติ๊ก “แสดงไฟล์ที่ซ่อน” ขึ้นเฉพาะที่มีไฟล์ซ่อน\n• เจ้าของ NAS: ปุ่ม “จัดการผู้ใช้ในบ้าน…” ในตั้งค่า เปิดหน้าเว็บ NAS ตรงส่วนผู้ใช้ในบ้าน (เพิ่ม Gmail, ตั้งเป็นดูอย่างเดียว)",
     "mac": {
-      "name": "MzDownloader-1.0.28-mac-arm64.dmg",
-      "size": 130880209,
-      "sha256": "f960bb42bef94b73817536c47769c51bdc12438aff292a1524cb30119b6b98ae",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.28/MzDownloader-1.0.28-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.29-mac-arm64.dmg",
+      "size": 133156769,
+      "sha256": "20dbec4271d7767794e0d858fc3d04a03f6fb23f856cb0d95198892fd373c322",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.29/MzDownloader-1.0.29-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.28.exe",
-      "size": 153116110,
-      "sha256": "a0179388ec0981f85a54dc57d5e9e7a773257b1aeb7d9a8fe5b09acb76d3e2a3",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.28/MzDownloader-Setup-1.0.28.exe"
+      "name": "MzDownloader-Setup-1.0.29.exe",
+      "size": 155114559,
+      "sha256": "c2f90ccb13a0c8dd9cbf9450beb6540b717387a2db72cdefdc8c6a3f631cc9e9",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.29/MzDownloader-Setup-1.0.29.exe"
     }
   },
   "android": {
