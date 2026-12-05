@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.24",
-    "notes": "โหมด NAS: ส่งลิงก์ไปโหลดบน NAS (เลือก “โหลดที่: เครื่องนี้ / NAS”), เมนู NAS ดูคิวและ playlist บน NAS, ตัวเล่นวิดีโอในแอป (ถัดไป/ก่อนหน้า ลากเพื่อเลื่อน กดค้าง 2×), ย้ายโฟลเดอร์บน NAS, เติมรูปปกให้คลิปเก่า, ช่องติ๊กในตั้งค่าเรียงสวยขึ้น",
+    "version": "1.0.25",
+    "notes": "- เอาคลิปออกจากคิวแล้วไฟล์ยังอยู่ (ซ่อนจากคิว) กด “เลิกทำ” ได้ และติ๊ก “แสดงไฟล์ที่ซ่อน” เพื่อดูอีกครั้ง (มีในหน้า playlist ด้วย) · ลบไฟล์ต้องยืนยันอีกครั้ง\n- NAS: เข้าสู่ระบบด้วย Google สำหรับคนในบ้าน (แต่ละคนเห็นเฉพาะคิวและไฟล์ของตัวเอง)\n- NAS: แชร์คลิปหรือ playlist ให้ทุกคนหรือเลือกคน และแท็บ “แชร์กับฉัน”\n- NAS: อยู่บ้านใช้ที่อยู่ในบ้านให้เองเพื่อความเร็ว นอกบ้านใช้ที่อยู่สาธารณะ (🏠/🌐 เลือกเองได้)",
     "mac": {
-      "name": "MzDownloader-1.0.24-mac-arm64.dmg",
-      "size": 130600473,
-      "sha256": "f8fc2314dd51a5f151ffd002e0aadf8abdd8b36cd0b96571a91cf09037653127",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.24/MzDownloader-1.0.24-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.25-mac-arm64.dmg",
+      "size": 130903268,
+      "sha256": "9d6db822e1243b3da2663f1607b0c1dee728a04e28002c3cacb866d15d82da65",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.25/MzDownloader-1.0.25-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.24.exe",
-      "size": 153046489,
-      "sha256": "da820810aecb0320f886695ba23740dd5b8cd4c16b583c4cffe5467eeee40907",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.24/MzDownloader-Setup-1.0.24.exe"
+      "name": "MzDownloader-Setup-1.0.25.exe",
+      "size": 153077714,
+      "sha256": "5e1ffc1a96dbc7ce21d1ab5c6f6ca9956e5b1b79f55c83f436118d3809edd2ed",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.25/MzDownloader-Setup-1.0.25.exe"
     }
   },
   "android": {
