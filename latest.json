@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.17",
-    "notes": "- เปลี่ยนรูปปกคลิปบน NAS เองได้: กดปุ่มกล้องตอนเล่นเพื่อใช้ภาพตรงนั้น หรือเลือกรูปจากมือถือ (กลับไปใช้ปกเดิมได้) และตั้งรูปของ playlist ได้\n- บันทึกคลิปจาก NAS ลงมือถือในแอปเลย มีแถบบอกความคืบหน้า และ “ส่งต่อไฟล์ (LINE, Messenger…)” หรือส่งลิงก์ต้นฉบับ\n- เมนู “แชร์…” เปลี่ยนชื่อเป็น “แชร์ให้คนในบ้าน…” · เมนูเปิดครบทุกข้อไม่ต้องลากขึ้น\n- รวมปุ่มด้านบนเหลือแถวเดียว: มือถือ | NAS | แชร์กับฉัน\n- “เอากลับเข้าคิว” เปลี่ยนเป็น “เลิกซ่อน”",
+    "version": "1.0.18",
+    "notes": "- มือถือที่ตั้งตัวหนังสือใหญ่มาก หน้าแอปไม่เพี้ยนแล้ว (ตัวหนังสือในแอปใหญ่ตามมือถือได้ไม่เกิน 1.15 เท่า)\n- แถวปุ่ม ทั้งหมด / YouTube / Facebook เลื่อนซ้ายขวาได้ ปุ่มค้นหาไม่ตกขอบจอ",
     "apk": {
-      "name": "MzDownloader-1.0.17-android.apk",
-      "size": 113032268,
-      "sha256": "67515557ba451251d6a0a4016d7f569cb468b7edf054d9c7061a4873ac69ab85",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.17/MzDownloader-1.0.17-android.apk"
+      "name": "MzDownloader-1.0.18-android.apk",
+      "size": 113033744,
+      "sha256": "48abb84761e6e309e28232cd8f7cfd14993ba6946d7caf26560f3ca4714d8452",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.18/MzDownloader-1.0.18-android.apk"
     }
   }
 }
