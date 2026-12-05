@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.26",
-    "notes": "- เปลี่ยนรูปปกคลิปเองได้: เลือกภาพจากในคลิป หรือรูปของเราเอง (กลับไปใช้ปกเดิมได้) และตั้งรูปของ playlist ได้ ทั้งคิวในเครื่องและ NAS\n- คลิปเก่าที่ดึงกลับมาจากประวัติ กลับไปอยู่ใน playlist เดิม · “เอากลับเข้าคิว” เปลี่ยนเป็น “เลิกซ่อน”\n- NAS: “แชร์…” เปลี่ยนชื่อเป็น “แชร์ให้คนในบ้าน…” · คัดลอกลิงก์ไว้ส่งต่อใน LINE ได้",
+    "version": "1.0.27",
+    "notes": "- คลิปหรือ playlist บน NAS ที่แชร์ให้คนในบ้านแล้ว มีไอคอนรูปคนสีเขียวต่อท้ายรายละเอียด (หลัง “เช็กล่าสุด …”) คลิกเพื่อดูว่าแชร์ให้ใคร หรือแก้ไขได้เลย",
     "mac": {
-      "name": "MzDownloader-1.0.26-mac-arm64.dmg",
-      "size": 131236476,
-      "sha256": "f4690f71a1064d506e01bc4a9281c764b579fb39e818be2e768d2556814d9f0b",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.26/MzDownloader-1.0.26-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.27-mac-arm64.dmg",
+      "size": 131237797,
+      "sha256": "5134a20a09f655cdf3389b74e277ec1ad8dae21c6a64389dea6029a37ddca606",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.27/MzDownloader-1.0.27-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.26.exe",
-      "size": 153083586,
-      "sha256": "4b2e028fe317f772c97d425914121bb1f3121b17b501abb73031674bf7941ff2",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.26/MzDownloader-Setup-1.0.26.exe"
+      "name": "MzDownloader-Setup-1.0.27.exe",
+      "size": 153108369,
+      "sha256": "6aa5556022a2d618c969b313d510e1a55a8848d201451542bbe2b145618f7ab5",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.27/MzDownloader-Setup-1.0.27.exe"
     }
   },
   "android": {
