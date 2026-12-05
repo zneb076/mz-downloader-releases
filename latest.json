@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.25",
-    "notes": "- เอาคลิปออกจากคิวแล้วไฟล์ยังอยู่ (ซ่อนจากคิว) กด “เลิกทำ” ได้ และติ๊ก “แสดงไฟล์ที่ซ่อน” เพื่อดูอีกครั้ง (มีในหน้า playlist ด้วย) · ลบไฟล์ต้องยืนยันอีกครั้ง\n- NAS: เข้าสู่ระบบด้วย Google สำหรับคนในบ้าน (แต่ละคนเห็นเฉพาะคิวและไฟล์ของตัวเอง)\n- NAS: แชร์คลิปหรือ playlist ให้ทุกคนหรือเลือกคน และแท็บ “แชร์กับฉัน”\n- NAS: อยู่บ้านใช้ที่อยู่ในบ้านให้เองเพื่อความเร็ว นอกบ้านใช้ที่อยู่สาธารณะ (🏠/🌐 เลือกเองได้)",
+    "version": "1.0.26",
+    "notes": "- เปลี่ยนรูปปกคลิปเองได้: เลือกภาพจากในคลิป หรือรูปของเราเอง (กลับไปใช้ปกเดิมได้) และตั้งรูปของ playlist ได้ ทั้งคิวในเครื่องและ NAS\n- คลิปเก่าที่ดึงกลับมาจากประวัติ กลับไปอยู่ใน playlist เดิม · “เอากลับเข้าคิว” เปลี่ยนเป็น “เลิกซ่อน”\n- NAS: “แชร์…” เปลี่ยนชื่อเป็น “แชร์ให้คนในบ้าน…” · คัดลอกลิงก์ไว้ส่งต่อใน LINE ได้",
     "mac": {
-      "name": "MzDownloader-1.0.25-mac-arm64.dmg",
-      "size": 130903268,
-      "sha256": "9d6db822e1243b3da2663f1607b0c1dee728a04e28002c3cacb866d15d82da65",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.25/MzDownloader-1.0.25-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.26-mac-arm64.dmg",
+      "size": 131236476,
+      "sha256": "f4690f71a1064d506e01bc4a9281c764b579fb39e818be2e768d2556814d9f0b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.26/MzDownloader-1.0.26-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.25.exe",
-      "size": 153077714,
-      "sha256": "5e1ffc1a96dbc7ce21d1ab5c6f6ca9956e5b1b79f55c83f436118d3809edd2ed",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.25/MzDownloader-Setup-1.0.25.exe"
+      "name": "MzDownloader-Setup-1.0.26.exe",
+      "size": 153083586,
+      "sha256": "4b2e028fe317f772c97d425914121bb1f3121b17b501abb73031674bf7941ff2",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.26/MzDownloader-Setup-1.0.26.exe"
     }
   },
   "android": {
