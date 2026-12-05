@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.18",
-    "notes": "- มือถือที่ตั้งตัวหนังสือใหญ่มาก หน้าแอปไม่เพี้ยนแล้ว (ตัวหนังสือในแอปใหญ่ตามมือถือได้ไม่เกิน 1.15 เท่า)\n- แถวปุ่ม ทั้งหมด / YouTube / Facebook เลื่อนซ้ายขวาได้ ปุ่มค้นหาไม่ตกขอบจอ",
+    "version": "1.0.19",
+    "notes": "- คลิปหรือ playlist บน NAS ที่แชร์ให้คนในบ้านแล้ว มีไอคอนรูปคนสีเขียวให้เห็น แตะเพื่อดูว่าแชร์ให้ใคร หรือแก้ไขได้เลย",
     "apk": {
-      "name": "MzDownloader-1.0.18-android.apk",
-      "size": 113033744,
-      "sha256": "48abb84761e6e309e28232cd8f7cfd14993ba6946d7caf26560f3ca4714d8452",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.18/MzDownloader-1.0.18-android.apk"
+      "name": "MzDownloader-1.0.19-android.apk",
+      "size": 113041316,
+      "sha256": "9c379d3daea45060f22098ff85ae615eceb63bcbbc232d2c4e87f2530839aea9",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.19/MzDownloader-1.0.19-android.apk"
     }
   }
 }
