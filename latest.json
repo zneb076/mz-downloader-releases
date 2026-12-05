@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.20",
-    "notes": "• วางหรือแชร์ลิงก์ TikTok, Instagram, Pinterest, X ได้แล้ว — เก็บที่ Download/Mz Downloader/ชื่อเว็บ/ชื่อบัญชี\n• ตัวกรองเป็นไอคอนของแต่ละเว็บ ทั้งแท็บมือถือและแท็บ NAS · แถวในแท็บ NAS มีไอคอนบอกว่ามาจากเว็บไหน\n• MP4 · เปิดได้ทุกเครื่อง: ถ้าคลิปต้นทางเป็น HEVC จะแปลงเป็น H.264 ให้อัตโนมัติ\n• คลิปแนวตั้ง (TikTok, Reels, Shorts) ได้ความชัด 1080p เต็ม",
+    "version": "1.0.21",
+    "notes": "• หน้า “ดูคลิป” (ไอคอนทีวีที่หน้าแรก): คลิปของคุณบน NAS และที่คนในบ้านแชร์ให้ เลือกแบบแถว / ตาราง / รายการได้\n• ดูต่อจากที่ค้างไว้ได้ทุกเครื่อง มีเครื่องหมายดูแล้ว ค้นหา และปุ่มบันทึกลงมือถือทุกคลิป\n• บัญชี “ดูอย่างเดียว” เปิดแอปมาเข้าหน้าดูคลิปเลย\n• วางลิงก์บัญชี TikTok แล้วเลือกคลิปจากบัญชีได้ และติดตามบน NAS ได้\n• ติ๊ก “แสดงไฟล์ที่ซ่อน” ขึ้นเฉพาะที่มีไฟล์ซ่อน · playlist ที่มีไฟล์ซ่อนมีเครื่องหมายตาปิด\n• กลับจากดูคลิปแนวตั้งเต็มจอแล้ว แถบด้านบนไม่หายอีก",
     "apk": {
-      "name": "MzDownloader-1.0.20-android.apk",
-      "size": 113961974,
-      "sha256": "dd3c738bbd2b808151883b51f77088f01db508a0477a5d9018e8af1b7d6e6b12",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.20/MzDownloader-1.0.20-android.apk"
+      "name": "MzDownloader-1.0.21-android.apk",
+      "size": 114114114,
+      "sha256": "2d3aecd47dcf8a02e3b08759c7f007eed51a5b786c918de26c620c66299ecaa4",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.21/MzDownloader-1.0.21-android.apk"
     }
   }
 }
