@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.36",
-    "notes": "- สถิติอัลบั้ม: ลิงก์ที่ยกเลิกแล้วยังเห็นชื่อ และบอกว่ายกเลิกเมื่อไหร่ (“ยกเลิกเมื่อ …” / “หมดอายุแล้ว · ลบเมื่อ …”)",
+    "version": "1.0.37",
+    "notes": "- หน้า NAS: ปุ่ม “สถิติการดาวน์โหลด” (เปิดหน้าสถิติบนเว็บ NAS)",
     "mac": {
-      "name": "MzDownloader-1.0.36-mac-arm64.dmg",
-      "size": 133346281,
-      "sha256": "479a954433f4aa7647785729f6a2511d81384e15720fa5d3b80f701baa7774ae",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.36/MzDownloader-1.0.36-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.37-mac-arm64.dmg",
+      "size": 133347776,
+      "sha256": "fcc64d0a5a31390d0ce3bbf205deddebb2e475a0ed421ec0c8c28584b8c15780",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.37/MzDownloader-1.0.37-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.36.exe",
-      "size": 155306527,
-      "sha256": "8ec003c0f670703af80f0a770042d6885456b68220b683a52c35dc50fda53e2d",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.36/MzDownloader-Setup-1.0.36.exe"
+      "name": "MzDownloader-Setup-1.0.37.exe",
+      "size": 155301979,
+      "sha256": "3adbd7d645e91246505a4e6b0878f33038f7230e4c693e7c3b7e4db2109c4e41",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.37/MzDownloader-Setup-1.0.37.exe"
     }
   },
   "android": {
