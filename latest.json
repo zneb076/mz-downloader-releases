@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.26",
-    "notes": "- อัลบั้ม: ตอนสร้างลิงก์แชร์ เลือกได้ว่าจะแชร์อัลบั้มย่อยไหนบ้าง (หรือทั้งหมด) — แตะรูปปก แถวละ 4 เหมือนหน้าเว็บ\n- อัลบั้ม: ปุ่ม “‹ กลับ” อยู่เหนือชื่ออัลบั้ม",
+    "version": "1.0.27",
+    "notes": "- อัลบั้ม: แถบบอกทาง “🖼 หน้าหลัก › อัลบั้ม › อัลบั้มย่อย” อยู่เหนือชื่ออัลบั้ม กดชื่อไหนก็กลับไปที่นั่น เหมือนหน้าเว็บ",
     "apk": {
-      "name": "MzDownloader-1.0.26-android.apk",
-      "size": 114664882,
-      "sha256": "768872d90ac77233156f60b61dccdd440b985921ba58094eb34fd1ee8ea71f27",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.26/MzDownloader-1.0.26-android.apk"
+      "name": "MzDownloader-1.0.27-android.apk",
+      "size": 114667786,
+      "sha256": "8d0d3b6d1664270962e3877487d0a5c4072b1666f5087b760a698aa94f54f755",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.27/MzDownloader-1.0.27-android.apk"
     }
   }
 }
