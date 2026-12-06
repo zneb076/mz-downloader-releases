@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.30",
-    "notes": "- แท็บ NAS: กด 📊 เปิดหน้าสถิติการดาวน์โหลดในแอปเลย (ไม่เด้งไป Chrome แล้ว) — พื้นที่ว่าง, ดิสก์ของ NAS, โหลดเสร็จต่อวัน (แตะแท่งเพื่อดูวันนั้น), โฟลเดอร์ที่ใหญ่ที่สุด, ↻ นับใหม่",
+    "version": "1.0.31",
+    "notes": "- ถังขยะ: ไอคอน 🗑 บนแถบด้านบน (ก่อน ⚙ ตั้งค่า) — ดูคลิป รูป และอัลบั้มที่ลบจาก NAS กู้คืนกลับที่เดิม หรือลบถาวร\n- ใต้ชื่อแอปแสดงเลขเวอร์ชัน\n- ต้องอัปเดต NAS เป็นเวอร์ชันล่าสุดด้วย หน้าถังขยะถึงจะใช้ได้",
     "apk": {
-      "name": "MzDownloader-1.0.30-android.apk",
-      "size": 114703322,
-      "sha256": "7713a5fb42b080bd515dd7d9cf67f22dcd1a796f8bda99e1165297be04f83eaa",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.30/MzDownloader-1.0.30-android.apk"
+      "name": "MzDownloader-1.0.31-android.apk",
+      "size": 114803194,
+      "sha256": "98bcf67e1a589ff3c9fd13343f0eb8c6cad104b77affb7d65519166442557a48",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.31/MzDownloader-1.0.31-android.apk"
     }
   }
 }
