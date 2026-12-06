@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.30",
-    "notes": "• หน้า “ดูคลิป” ในแอป (เมนูด้านซ้าย ไอคอนทีวี): คลิปของคุณบน NAS และที่คนในบ้านแชร์ให้ เลือกแบบแถว / ตาราง / รายการได้ (ตั้งค่า › หน้าตา)\n• ดูต่อจากที่ค้างไว้ได้ทุกเครื่อง มีเครื่องหมายดูแล้ว ค้นหา หน้า playlist และปุ่มบันทึกลงเครื่องนี้ (คลิกขวาที่คลิปเพื่อดูเมนู)\n• บัญชี “ดูอย่างเดียว” เปิดแอปมาเข้าหน้าดูคลิปเลย ไม่มีหน้าคิว NAS และไม่มีตัวเลือกส่งไป NAS\n• ตัวเล่นในแอปจำตำแหน่งที่ดูได้แม่นขึ้น",
+    "version": "1.0.31",
+    "notes": "• ค้นหาแบบใหม่ทุกช่อง (หน้าดูคลิป คิว NAS และคิวเครื่องนี้): หลายคำเว้นวรรค ขึ้นอันที่มีทุกคำก่อน ตามด้วยบางคำ · ตัวเลขหาทั้งตัว (2 เจอ EP02 แต่ไม่เจอ 2026) · หาจากชื่อ playlist ชื่อช่อง คนที่แชร์ ชื่อเว็บ · พิมพ์ไทยติดกันได้ · \"วลี\" และ -คำ · ไฮไลต์คำที่เจอ · กด ⓘ ข้างช่องค้นหาดูวิธีใช้\n• ตัวเล่น: ลากขึ้นลงฝั่งขวาของภาพ = เสียง ฝั่งซ้าย = ความสว่างของภาพ\n• ตอนลากแถบเวลา (หรือลากบนภาพ) จะขึ้นภาพตัวอย่าง ณ จุดนั้น",
     "mac": {
-      "name": "MzDownloader-1.0.30-mac-arm64.dmg",
-      "size": 133115365,
-      "sha256": "80954109e6e2947b2f9fd7695574e226f0d8946a5933d34052db64bfffd19da5",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.30/MzDownloader-1.0.30-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.31-mac-arm64.dmg",
+      "size": 133781634,
+      "sha256": "0a1acab107caa2f8160ea0dbccba87ba1fa29ea136d9243bbac8abda19394187",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.31/MzDownloader-1.0.31-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.30.exe",
-      "size": 155160245,
-      "sha256": "88e3ea60b4d333bec97fd83cf62c1263f2517696f270e3568fe9b9e23639035b",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.30/MzDownloader-Setup-1.0.30.exe"
+      "name": "MzDownloader-Setup-1.0.31.exe",
+      "size": 155183719,
+      "sha256": "1d2c89316e0557a242d951824ec2c874e4d5388f6b71d763ba531b95c75dcf16",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.31/MzDownloader-Setup-1.0.31.exe"
     }
   },
   "android": {
