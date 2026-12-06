@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.25",
-    "notes": "- header อยู่ทุกหน้า: ดาวน์โหลด · ดูคลิป · อัลบั้ม · ตั้งค่า — หน้าที่อยู่เป็นสีเขียว\n- ⏸ หยุดทั้งหมด / ▶ โหลดต่อทั้งหมด เป็นไอคอนข้าง “คิวดาวน์โหลด” — กดแล้วบอกว่าทำอะไรไป และกด “เลิกทำ” ได้\n- สถิติอัลบั้ม: เอารายการ “ล่าสุด” ที่ยาวออก — ช่องดาวน์โหลดบอกว่าโหลดล่าสุดเมื่อไหร่ กี่ไฟล์",
+    "version": "1.0.26",
+    "notes": "- อัลบั้ม: ตอนสร้างลิงก์แชร์ เลือกได้ว่าจะแชร์อัลบั้มย่อยไหนบ้าง (หรือทั้งหมด) — แตะรูปปก แถวละ 4 เหมือนหน้าเว็บ\n- อัลบั้ม: ปุ่ม “‹ กลับ” อยู่เหนือชื่ออัลบั้ม",
     "apk": {
-      "name": "MzDownloader-1.0.25-android.apk",
-      "size": 114629862,
-      "sha256": "b528a66e21c506de6882596522cbbf3c551d9ff7173e5c4aa862a95c712fb159",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.25/MzDownloader-1.0.25-android.apk"
+      "name": "MzDownloader-1.0.26-android.apk",
+      "size": 114664882,
+      "sha256": "768872d90ac77233156f60b61dccdd440b985921ba58094eb34fd1ee8ea71f27",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.26/MzDownloader-1.0.26-android.apk"
     }
   }
 }
