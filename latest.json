@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.32",
-    "notes": "• ใหม่: หน้า “อัลบั้ม” ในแอป (เมนูด้านซ้าย) — ลากโฟลเดอร์รูป/คลิปมาวางได้เลย โฟลเดอร์ย่อยกลายเป็นอัลบั้มย่อย อยู่บ้านอัปโหลดเร็วผ่านวงแลน ถ้าหลุดหรือปิดแอปไปจะอัปต่อจากที่ค้างไว้เอง\n• แชร์อัลบั้มด้วยลิงก์ + QR (คลิกขวาที่อัลบั้ม › แชร์): ให้โหลดรูปต้นฉบับได้หรือดูอย่างเดียว ให้คนอื่นเพิ่มรูปได้ ใส่รหัสผ่าน ตั้งวันหมดอายุ ตั้งชื่อลิงก์ไว้ดูเองได้ (เช่น “กลุ่มเพื่อน”) — กดสร้างซ้ำได้ลิงก์เดิม ไม่ซ้ำซ้อน ลิงก์ที่ส่งใน LINE ขึ้นชื่ออัลบั้มกับรูปปก\n• ดูรูปได้ 3 แบบ: ▦ ตาราง (ปรับขนาดได้) ▭ แกลเลอรี ▢ ทีละรูป และ ⛶ เต็มจอ\n• สถิติของแต่ละอัลบั้ม: กี่คนเปิดลิงก์ โหลดรูปไปเท่าไร พร้อมกราฟรายวันและแยกตามลิงก์ (7 / 30 / 90 วัน)\n• ลบทั้งอัลบั้มต้องพิมพ์ delete ก่อน กันลบพลาด (รูปบน NAS จะถูกลบด้วย)",
+    "version": "1.0.33",
+    "notes": "- สถิติอัลบั้ม: เอารายการ “ล่าสุด” ที่ยาวออก — ช่องดาวน์โหลดบอกว่าโหลดล่าสุดเมื่อไหร่ กี่ไฟล์",
     "mac": {
-      "name": "MzDownloader-1.0.32-mac-arm64.dmg",
-      "size": 134257519,
-      "sha256": "7932f5b93b8c6fe5bc1cf7a13e1bea4613eac314a05eafc5032a9ec2080a2870",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.32/MzDownloader-1.0.32-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.33-mac-arm64.dmg",
+      "size": 133264025,
+      "sha256": "be4286b3480a8b24cedd4c4c2227b15218a41de6ac0ca682b2e1fdb0abf17801",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.33/MzDownloader-1.0.33-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.32.exe",
-      "size": 155290743,
-      "sha256": "b71a424343a6853ade3f5f15507f644a7c4eb409f74527a117fc1e1dd54dff0a",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.32/MzDownloader-Setup-1.0.32.exe"
+      "name": "MzDownloader-Setup-1.0.33.exe",
+      "size": 155297959,
+      "sha256": "542622abc7156a5d74a497b940d2c63941deb63c7165e1115e404bc03b45993e",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.33/MzDownloader-Setup-1.0.33.exe"
     }
   },
   "android": {
