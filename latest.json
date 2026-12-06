@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.38",
-    "notes": "- หน้า NAS: “สถิติการดาวน์โหลด” เปิดเป็นหน้าต่างในแอป (ไม่ต้องเปิดเบราว์เซอร์)\n- เครื่องนี้: ดับเบิลคลิกคลิปที่โหลดเสร็จ เล่นใน player ของแอป — เล่นต่อทั้งรายการ / playlist และดูต่อจากที่ค้างไว้\n- คลิกขวา › “เปิดด้วยโปรแกรมของเครื่อง” ถ้าอยากใช้ QuickTime / Media Player · ไฟล์ที่ player เล่นไม่ได้จะเปิดด้วยโปรแกรมของเครื่องให้เอง\n- ไฟล์เสียง (mp3 / m4a) แสดงรูปปกแทนจอดำ",
+    "version": "1.0.39",
+    "notes": "- ถังขยะ: เมนูใหม่ล่างสุดของแถบซ้าย — ดูคลิป รูป และอัลบั้มที่ลบจาก NAS (คลิปเล่นได้ รูปเปิดดูได้) กู้คืนกลับที่เดิม หรือลบถาวร\n- อัลบั้ม: รูปที่วันที่ถ่ายหายไป (เช่น ครอปในแอปอื่น) เรียงตามเลขไฟล์ ไม่ไปอยู่ท้ายสุด\n- ต้องอัปเดต NAS เป็นเวอร์ชันล่าสุดด้วย หน้าถังขยะถึงจะใช้ได้",
     "mac": {
-      "name": "MzDownloader-1.0.38-mac-arm64.dmg",
-      "size": 133359908,
-      "sha256": "ae0939ce8aa3e00d252577f8aeaa5ce5499fee40e5dedc1142650e2fe8ac129e",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.38/MzDownloader-1.0.38-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.39-mac-arm64.dmg",
+      "size": 133380846,
+      "sha256": "f0e9a1e4589d3077e3545fd294f01adcc342004ae06b84fc7e348958a922a6eb",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.39/MzDownloader-1.0.39-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.38.exe",
-      "size": 155310079,
-      "sha256": "b59fa51d1a9630df7a73c0b4b8766ebbce33a1a2d291d30c37e910378ae0ba60",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.38/MzDownloader-Setup-1.0.38.exe"
+      "name": "MzDownloader-Setup-1.0.39.exe",
+      "size": 155314820,
+      "sha256": "4b2aa52d27e64358ae27f4813007552d1ee23a322d1360d2aaee0720c58f9934",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.39/MzDownloader-Setup-1.0.39.exe"
     }
   },
   "android": {
