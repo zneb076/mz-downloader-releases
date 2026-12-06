@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.27",
-    "notes": "- อัลบั้ม: แถบบอกทาง “🖼 หน้าหลัก › อัลบั้ม › อัลบั้มย่อย” อยู่เหนือชื่ออัลบั้ม กดชื่อไหนก็กลับไปที่นั่น เหมือนหน้าเว็บ",
+    "version": "1.0.28",
+    "notes": "- สถิติอัลบั้ม: ลิงก์ที่ยกเลิกแล้วบอกว่ายกเลิกเมื่อไหร่ (“ยกเลิกเมื่อ …” / “หมดอายุแล้ว · ลบเมื่อ …”)",
     "apk": {
-      "name": "MzDownloader-1.0.27-android.apk",
-      "size": 114667786,
-      "sha256": "8d0d3b6d1664270962e3877487d0a5c4072b1666f5087b760a698aa94f54f755",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.27/MzDownloader-1.0.27-android.apk"
+      "name": "MzDownloader-1.0.28-android.apk",
+      "size": 114668746,
+      "sha256": "8f45a74dc0caf78010691ef383f375cc1df5edfc5604406f732b8397ed3d9acb",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.28/MzDownloader-1.0.28-android.apk"
     }
   }
 }
