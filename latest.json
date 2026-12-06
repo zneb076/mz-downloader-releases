@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.28",
-    "notes": "- สถิติอัลบั้ม: ลิงก์ที่ยกเลิกแล้วบอกว่ายกเลิกเมื่อไหร่ (“ยกเลิกเมื่อ …” / “หมดอายุแล้ว · ลบเมื่อ …”)",
+    "version": "1.0.29",
+    "notes": "- ตั้งค่า › NAS: ปุ่ม “จัดการผู้ใช้ในบ้าน…” สำหรับเจ้าของ NAS (เปิดหน้าเว็บ NAS ที่ส่วนผู้ใช้ในบ้าน)\n- แท็บ NAS: ไอคอน 📊 ดูสถิติการดาวน์โหลด (เปิดหน้าสถิติบนเว็บ NAS)\n- แท็บ NAS: จำนวนในคิวอยู่บรรทัดของตัวเอง อ่านง่ายขึ้น",
     "apk": {
-      "name": "MzDownloader-1.0.28-android.apk",
-      "size": 114668746,
-      "sha256": "8f45a74dc0caf78010691ef383f375cc1df5edfc5604406f732b8397ed3d9acb",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.28/MzDownloader-1.0.28-android.apk"
+      "name": "MzDownloader-1.0.29-android.apk",
+      "size": 114672698,
+      "sha256": "41110332fb3bce169b1269d0a4f29d9a0d4622a8708810dbbc140fb78a2be1e3",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.29/MzDownloader-1.0.29-android.apk"
     }
   }
 }
