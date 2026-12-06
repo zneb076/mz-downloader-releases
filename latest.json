@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.34",
-    "notes": "- อัลบั้ม: ตอนสร้างลิงก์แชร์ เลือกได้ว่าจะแชร์อัลบั้มย่อยไหนบ้าง (หรือทั้งหมด) — แตะรูปปก",
+    "version": "1.0.35",
+    "notes": "- อัลบั้ม: แถบบอกทาง “🖼 หน้าหลัก › อัลบั้ม › อัลบั้มย่อย” อยู่บรรทัดบน กดชื่อไหนก็กลับไปที่นั่น และชื่ออัลบั้มตัวใหญ่อยู่บรรทัดถัดไป เหมือนหน้าเว็บ",
     "mac": {
-      "name": "MzDownloader-1.0.34-mac-arm64.dmg",
-      "size": 133874808,
-      "sha256": "e2a0d5d83a75db272b1631a1d26b9581e427f291e613158a6e4634a1c7c7894c",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.34/MzDownloader-1.0.34-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.35-mac-arm64.dmg",
+      "size": 133345021,
+      "sha256": "0781f1445c4c09674fba1481c01420ed4534db5bb9b3c6cf147b49fa7d2c0d2b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.35/MzDownloader-1.0.35-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.34.exe",
-      "size": 155303082,
-      "sha256": "e4a5c4a1d36cdfc6d15dd18fc610b01f592066aab3fa5dd1f40c24e97dc84c10",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.34/MzDownloader-Setup-1.0.34.exe"
+      "name": "MzDownloader-Setup-1.0.35.exe",
+      "size": 155303759,
+      "sha256": "ef2f1d7b2cd8c50aaf66561a0a4864f708df99a7c7f3f6f1b2a1f963ce3f7ec3",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.35/MzDownloader-Setup-1.0.35.exe"
     }
   },
   "android": {
