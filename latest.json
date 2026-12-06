@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.33",
-    "notes": "- สถิติอัลบั้ม: เอารายการ “ล่าสุด” ที่ยาวออก — ช่องดาวน์โหลดบอกว่าโหลดล่าสุดเมื่อไหร่ กี่ไฟล์",
+    "version": "1.0.34",
+    "notes": "- อัลบั้ม: ตอนสร้างลิงก์แชร์ เลือกได้ว่าจะแชร์อัลบั้มย่อยไหนบ้าง (หรือทั้งหมด) — แตะรูปปก",
     "mac": {
-      "name": "MzDownloader-1.0.33-mac-arm64.dmg",
-      "size": 133264025,
-      "sha256": "be4286b3480a8b24cedd4c4c2227b15218a41de6ac0ca682b2e1fdb0abf17801",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.33/MzDownloader-1.0.33-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.34-mac-arm64.dmg",
+      "size": 133874808,
+      "sha256": "e2a0d5d83a75db272b1631a1d26b9581e427f291e613158a6e4634a1c7c7894c",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.34/MzDownloader-1.0.34-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.33.exe",
-      "size": 155297959,
-      "sha256": "542622abc7156a5d74a497b940d2c63941deb63c7165e1115e404bc03b45993e",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.33/MzDownloader-Setup-1.0.33.exe"
+      "name": "MzDownloader-Setup-1.0.34.exe",
+      "size": 155303082,
+      "sha256": "e4a5c4a1d36cdfc6d15dd18fc610b01f592066aab3fa5dd1f40c24e97dc84c10",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.34/MzDownloader-Setup-1.0.34.exe"
     }
   },
   "android": {
