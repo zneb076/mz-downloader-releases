@@ -16,13 +16,13 @@
     }
   },
   "android": {
-    "version": "1.0.34",
-    "notes": "- ค้นหาอัลบั้ม: ช่องเดียวหาได้ทั้งอัลบั้มและอัลบั้มย่อยจากชื่อ และกดปุ่มปฏิทินถัดจากช่องค้นหา เพื่อดูเฉพาะรูปที่ถ่ายในปี เดือน หรือช่วงวันที่นั้น\n- ถังขยะย้ายไปอยู่ในหน้าตั้งค่า (🗑 ดูถังขยะ)\n- อัลบั้มโหลดใหม่เองเมื่อกลับเข้าแอป (จากแอปอื่น หน้าโฮม หรือหลังเลือกรูป)\n- ต้องอัปเดต NAS เป็นเวอร์ชันล่าสุดด้วย การค้นหาอัลบั้มถึงจะใช้ได้",
+    "version": "1.0.35",
+    "notes": "- popup ที่เด้งขึ้นจากด้านล่าง ปัดลงแล้วไม่ปิดเองแล้ว — ปิดได้โดยแตะนอก popup, กด ✕ มุมขวาบน หรือกดย้อนกลับ\n- ในหน้า playlist ที่ติดตามอยู่ แสดงป้าย \"ติดตามอยู่\" สีเขียว\n- ไอคอนแชร์ให้คนในบ้านเป็นแบบเส้นโปร่ง เหมือนหน้าเว็บ",
     "apk": {
-      "name": "MzDownloader-1.0.34-android.apk",
-      "size": 114903126,
-      "sha256": "2d8d3e6cd20a31f639480b0e63b398afe9b06e6997e7df46229f14e7e49b62bd",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.34/MzDownloader-1.0.34-android.apk"
+      "name": "MzDownloader-1.0.35-android.apk",
+      "size": 114911138,
+      "sha256": "297cb5eb44a5adbbee234c7b661200374ae22f96670f450c9cbd10b5d71ce34b",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/android-v1.0.35/MzDownloader-1.0.35-android.apk"
     }
   }
 }
