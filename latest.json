@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.45",
-    "notes": "- ตั้งค่า › NAS ดูง่ายขึ้น: เข้าระบบอยู่มีปุ่ม \"ออกจากระบบ\" ปุ่มเดียว ยังไม่เข้าระบบมีปุ่ม \"เข้าสู่ระบบด้วย Google\" (เจ้าของ NAS กด \"เจ้าของ NAS: เข้าด้วยรหัสผ่าน\" เพื่อใส่รหัสผ่าน)\n- ออกจากระบบแล้ว NAS ลบการเข้าสู่ระบบของเครื่องนี้ด้วย — จะเปลี่ยนบัญชี ให้ออกจากระบบก่อนแล้วเข้าสู่ระบบด้วย Google ใหม่\n- หลุดจากการเข้าสู่ระบบ NAS (เช่น ถูกสั่งออกจากเครื่องอื่น): มีแถบบนสุดของทุกหน้า พร้อมปุ่ม \"เข้าสู่ระบบด้วย Google\" และ \"ใช้รหัสผ่าน NAS\" — เข้าใหม่แล้วหน้าที่เปิดอยู่กลับมาใช้ได้ทันที",
+    "version": "1.0.46",
+    "notes": "- ไฟล์: หลุดจากการเข้าสู่ระบบหรือต่อ NAS ไม่ได้ ไม่ถอยออกจากโฟลเดอร์ที่ดูค้างไว้อีก — เข้าสู่ระบบใหม่ (หรือกด ↻) แล้วกลับมาที่โฟลเดอร์เดิม ตำแหน่งเดิม\n- อัลบั้ม: เช่นกัน ไม่ลืมอัลบั้มที่ดูค้างไว้ — ถอยขึ้นเฉพาะเมื่ออัลบั้มนั้นถูกลบหรือไม่มีสิทธิ์ดูแล้ว",
     "mac": {
-      "name": "MzDownloader-1.0.45-mac-arm64.dmg",
-      "size": 134082456,
-      "sha256": "a3cd9803346e5e35e313f077081738176a89fec64af4ae9a9f7a6dbe31830bbb",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.45/MzDownloader-1.0.45-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.46-mac-arm64.dmg",
+      "size": 134356347,
+      "sha256": "477afab6fce54e5c1f056eaddec804c4370d749dc41c73cfb93118b356648864",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.46/MzDownloader-1.0.46-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.45.exe",
-      "size": 155701200,
-      "sha256": "db4cf7e336bc1d596a5fcfc7d3dc39140f1d565ea06001d2baf451d8e603333a",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.45/MzDownloader-Setup-1.0.45.exe"
+      "name": "MzDownloader-Setup-1.0.46.exe",
+      "size": 155684492,
+      "sha256": "4999fd56c88319333485a0148bafa4f8264c4c8ad69e53007f0d61d18b97dc08",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.46/MzDownloader-Setup-1.0.46.exe"
     }
   },
   "android": {
