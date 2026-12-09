@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.46",
-    "notes": "- ไฟล์: หลุดจากการเข้าสู่ระบบหรือต่อ NAS ไม่ได้ ไม่ถอยออกจากโฟลเดอร์ที่ดูค้างไว้อีก — เข้าสู่ระบบใหม่ (หรือกด ↻) แล้วกลับมาที่โฟลเดอร์เดิม ตำแหน่งเดิม\n- อัลบั้ม: เช่นกัน ไม่ลืมอัลบั้มที่ดูค้างไว้ — ถอยขึ้นเฉพาะเมื่ออัลบั้มนั้นถูกลบหรือไม่มีสิทธิ์ดูแล้ว",
+    "version": "1.0.47",
+    "notes": "- อัลบั้ม: แชร์กับคนในบ้าน — ให้คนในบ้านเห็นอัลบั้มที่หน้า อัลบั้ม › แชร์กับฉัน (ทุกคน หรือเลือกเป็นคน รวมบัญชีดูอย่างเดียว) ดูและบันทึกลงเครื่องได้ ไม่ต้องส่งลิงก์ — ต้องอัปเดต NAS (mzdl-update) ก่อน\n- อัลบั้ม: ป้ายบนการ์ดมีไอคอนและอยู่ล่างรูปเหมือนบนเว็บ และ \"แชร์อยู่\" เปลี่ยนเป็น \"แชร์ลิงก์\"\n- อัลบั้ม › สถิติ: กดรูปใน \"รูปที่ถูกโหลด\" เปิดดูเต็มจอทับหน้าสถิติ ปิดแล้วกลับมาที่สถิติเหมือนเดิม",
     "mac": {
-      "name": "MzDownloader-1.0.46-mac-arm64.dmg",
-      "size": 134356347,
-      "sha256": "477afab6fce54e5c1f056eaddec804c4370d749dc41c73cfb93118b356648864",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.46/MzDownloader-1.0.46-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.47-mac-arm64.dmg",
+      "size": 134694384,
+      "sha256": "9a97c6b96a833ecb4bbf82e48fd70f6d9af5c96c711e53f35226c26872d490e1",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.47/MzDownloader-1.0.47-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.46.exe",
-      "size": 155684492,
-      "sha256": "4999fd56c88319333485a0148bafa4f8264c4c8ad69e53007f0d61d18b97dc08",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.46/MzDownloader-Setup-1.0.46.exe"
+      "name": "MzDownloader-Setup-1.0.47.exe",
+      "size": 155683106,
+      "sha256": "cf4cf0f39280433639197d36d1129a21af45d14bded1810aca12e43eb335fc94",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.47/MzDownloader-Setup-1.0.47.exe"
     }
   },
   "android": {
