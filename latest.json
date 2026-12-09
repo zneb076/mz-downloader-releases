@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.47",
-    "notes": "- อัลบั้ม: แชร์กับคนในบ้าน — ให้คนในบ้านเห็นอัลบั้มที่หน้า อัลบั้ม › แชร์กับฉัน (ทุกคน หรือเลือกเป็นคน รวมบัญชีดูอย่างเดียว) ดูและบันทึกลงเครื่องได้ ไม่ต้องส่งลิงก์ — ต้องอัปเดต NAS (mzdl-update) ก่อน\n- อัลบั้ม: ป้ายบนการ์ดมีไอคอนและอยู่ล่างรูปเหมือนบนเว็บ และ \"แชร์อยู่\" เปลี่ยนเป็น \"แชร์ลิงก์\"\n- อัลบั้ม › สถิติ: กดรูปใน \"รูปที่ถูกโหลด\" เปิดดูเต็มจอทับหน้าสถิติ ปิดแล้วกลับมาที่สถิติเหมือนเดิม",
+    "version": "1.0.48",
+    "notes": "- อัลบั้ม: ป้าย \"แชร์ลิงก์\" และ \"แชร์ในบ้าน\" บนการ์ดอัลบั้มเล็กลงและอยู่บรรทัดเดียวเสมอ — การ์ดที่แคบจะเหลือแค่ไอคอน (ชี้เมาส์เพื่อดูคำ)\n- อัลบั้ม › รูปปกเล็ก: อัลบั้มย่อยที่แชร์อยู่มีไอคอนลิงก์ / คนในบ้าน บอกที่มุมซ้ายล่างด้วย",
     "mac": {
-      "name": "MzDownloader-1.0.47-mac-arm64.dmg",
-      "size": 134694384,
-      "sha256": "9a97c6b96a833ecb4bbf82e48fd70f6d9af5c96c711e53f35226c26872d490e1",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.47/MzDownloader-1.0.47-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.48-mac-arm64.dmg",
+      "size": 134116859,
+      "sha256": "c08315f3c989950fa41d996e1bb5dab5bc14726a7fda1d6bb209787a87ad813a",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.48/MzDownloader-1.0.48-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.47.exe",
-      "size": 155683106,
-      "sha256": "cf4cf0f39280433639197d36d1129a21af45d14bded1810aca12e43eb335fc94",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.47/MzDownloader-Setup-1.0.47.exe"
+      "name": "MzDownloader-Setup-1.0.48.exe",
+      "size": 155703477,
+      "sha256": "88c20eeeabacc33e3258f821edf6d6dceb2da2d3455d497a9a33b74839a8e755",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.48/MzDownloader-Setup-1.0.48.exe"
     }
   },
   "android": {
