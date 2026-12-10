@@ -1,18 +1,18 @@
 {
   "desktop": {
-    "version": "1.0.48",
-    "notes": "- อัลบั้ม: ป้าย \"แชร์ลิงก์\" และ \"แชร์ในบ้าน\" บนการ์ดอัลบั้มเล็กลงและอยู่บรรทัดเดียวเสมอ — การ์ดที่แคบจะเหลือแค่ไอคอน (ชี้เมาส์เพื่อดูคำ)\n- อัลบั้ม › รูปปกเล็ก: อัลบั้มย่อยที่แชร์อยู่มีไอคอนลิงก์ / คนในบ้าน บอกที่มุมซ้ายล่างด้วย",
+    "version": "1.0.49",
+    "notes": "- อัลบั้ม: \"วันนี้เมื่อปีก่อน\" บนหน้าอัลบั้ม — การ์ดปีละใบ ของรูปที่ถ่ายวันนี้ในปีก่อน ๆ กดการ์ดแล้วเล่นสไลด์โชว์ของวันนั้น มีปุ่ม \"ไปที่อัลบั้ม\" และบันทึก\n- อัลบั้ม: ปุ่ม ▶ สไลด์โชว์ — รูปทั้งอัลบั้ม (รวมอัลบั้มย่อย) เต็มจอ เปลี่ยนรูปทุก 3 / 5 / 8 / 12 วินาที (กดที่ตัวเลขเพื่อเลือก)\n- อัลบั้ม › แชร์: แก้ลิงก์ที่ส่งไปแล้วได้ — อายุลิงก์ ดูและโหลดได้ / ดูอย่างเดียว และให้คนเพิ่มรูป ลิงก์เดิม ไม่ต้องส่งใหม่ (ปุ่ม \"แก้ไข\" อยู่ก่อน \"ยกเลิกลิงก์\")\n- อัลบั้ม › แชร์: หน้าต่างที่เปิดจากหน้าแชร์ ปิดแล้วกลับไปหน้าแชร์\n- อัลบั้ม: ปุ่มเล่นวิดีโอดูชัดขึ้น และชี้เมาส์ที่อัลบั้มเห็นแค่ชื่อ\n- หน้าเว็บบน NAS (ต้อง mzdl-update): หน้าลิงก์แชร์อัลบั้มแบบปกใหญ่, ตั้งค่า › หน้าตา จัดแบบแอป Mac, ลิงก์ \"ที่อยู่ในบ้าน\" เข้าระบบให้เอง",
     "mac": {
-      "name": "MzDownloader-1.0.48-mac-arm64.dmg",
-      "size": 134116859,
-      "sha256": "c08315f3c989950fa41d996e1bb5dab5bc14726a7fda1d6bb209787a87ad813a",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.48/MzDownloader-1.0.48-mac-arm64.dmg"
+      "name": "MzDownloader-1.0.49-mac-arm64.dmg",
+      "size": 134271906,
+      "sha256": "8ad30074c0e9ba176f7faeb277855dea21690c6afbedcf4f95df4ec170c7f298",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.49/MzDownloader-1.0.49-mac-arm64.dmg"
     },
     "windows": {
-      "name": "MzDownloader-Setup-1.0.48.exe",
-      "size": 155703477,
-      "sha256": "88c20eeeabacc33e3258f821edf6d6dceb2da2d3455d497a9a33b74839a8e755",
-      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.48/MzDownloader-Setup-1.0.48.exe"
+      "name": "MzDownloader-Setup-1.0.49.exe",
+      "size": 155721706,
+      "sha256": "6b38ba6ef0a609295639b2d6863f177312466b52fa5d355c66efa9e1a0b86b56",
+      "url": "https://github.com/zneb076/mz-downloader-releases/releases/download/desktop-v1.0.49/MzDownloader-Setup-1.0.49.exe"
     }
   },
   "android": {
